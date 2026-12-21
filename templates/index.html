@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VyapaarMitra AI</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>VyapaarMitra AI</h1>
+        <p>AI for Every Business</p>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h2>Your Business. Your Language. Your AI.</h2>
+            <p>Your voice-first assistant for Udyam Registration guidance.</p>
+        </section>
+
+        <section class="features">
+            <div class="feature">
+                <h3>🎙 Voice Assistant</h3>
+                <p>Speak naturally with your AI assistant.</p>
+            </div>
+
+            <div class="feature">
+                <h3>🌐 Multilingual Support</h3>
+                <p>Choose English, Tamil or Hindi.</p>
+            </div>
+
+            <div class="feature">
+                <h3>📋 Smart Guidance</h3>
+                <p>Understand the Udyam registration journey.</p>
+            </div>
+        </section>
+
+        <section class="assistant" id="assistant">
+            <h2>Meet Your AI Business Assistant</h2>
+            <p>Speak or type your business-related question.</p>
+
+            <label for="language">Choose your language</label>
+            <select id="language">
+                <option value="en-IN">English</option>
+                <option value="ta-IN">தமிழ் (Tamil)</option>
+                <option value="hi-IN">हिन्दी (Hindi)</option>
+            </select>
+
+            <div class="chat-box" id="chatBox">
+                <div class="bot-message">
+                    Hello! Welcome to VyapaarMitra AI.
+                    Tell me about your business.
+                </div>
+            </div>
+
+            <div class="voice-controls">
+                <button id="micButton" onclick="startListening()">
+                    🎙 Start Speaking
+                </button>
+                <button onclick="stopListening()">
+                    Stop Listening
+                </button>
+                <button onclick="stopSpeaking()">
+                    Stop Voice
+                </button>
+            </div>
+
+            <div class="message-controls">
+                <input
+                    type="text"
+                    id="userInput"
+                    placeholder="Type your business question..."
+                >
+                <button onclick="sendMessage()">Send</button>
+            </div>
+
+            <p id="voiceStatus">Voice assistant ready.</p>
+        </section>
+
+        <footer>
+            <p>VyapaarMitra AI | Your Business. Your Language. Your AI.</p>
+            <p>Registration is completed only through the official government portal.</p>
+            <a href="https://udyamregistration.gov.in/" target="_blank" rel="noopener">
+                Official Udyam Registration Portal
+            </a>
+        </footer>
+    </main>
+
+    <script src="/static/js/script.js"></script>
+</body>
+</html>
